@@ -1,0 +1,22 @@
+name: FloatTag
+version: '${project.version}'
+main: dev.floattag.FloatTag
+api-version: '1.21'
+description: Rotating info tag above player heads
+authors:
+  - gugli
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  floattag:
+    description: FloatTag main command
+    aliases:
+      - ft
+    usage: /floattag reload
+    permission: floattag.admin
+
+permissions:
+  floattag.admin:
+    description: Access to admin commands
+    default: op

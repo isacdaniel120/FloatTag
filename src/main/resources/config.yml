@@ -1,0 +1,16 @@
+rotation-interval: 60
+
+slots:
+  - "&a$&f %vault_balance_formatted% &8| &c☠ &f%statistic_deaths% Deaths"
+  - "&a$&f %vault_balance_formatted% &8| &6⚔ &f%statistic_player_kills% Kills"
+
+display:
+  offset-y: 0.3
+  scale: 1.0
+  view-range: 32
+  background: false
+  shadow: true
+
+messages:
+  reload: "&aFloatTag reloaded."
+  no-permission: "&cYou don't have permission."
